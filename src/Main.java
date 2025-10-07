@@ -9,26 +9,26 @@ public class Main{
                 new Livro("Python", "Adão")
         };
 
-        System.out.println(livros[0].toString());
+        System.out.println(livros[0]);
         livros[0].emprestar();
-        System.out.println(livros[0].toString());
+        System.out.println(livros[0]);
         livros[0].emprestar();
-        System.out.println(livros[0].toString());
+        System.out.println(livros[0]);
         livros[0].devolver();
-        System.out.println(livros[0].toString());
+        System.out.println(livros[0]);
 
         System.out.println("================================================");
 
         Livro livro1 = new Livro("HTML", "Edu");
         Livro livro2 = new Livro("C++","Jose");
 
-        System.out.println(livro1.toString());
+        System.out.println(livro1);
         livro1.emprestar();
-        System.out.println(livro1.toString());
+        System.out.println(livro1);
         livro1.emprestar();
-        System.out.println(livro1.toString());
+        System.out.println(livro1);
         livro1.devolver();
-        System.out.println(livro1.toString());
+        System.out.println(livro1);
 
     }
 }

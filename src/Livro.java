@@ -1,6 +1,6 @@
 public class Livro {
-    private String titulo;
-    private String autor;
+    private final String titulo;
+    private final String autor;
     protected boolean disponivel;
 
     public Livro(String titulo, String autor) {
@@ -35,8 +35,7 @@ public class Livro {
 
     @Override
     public String toString() {
-        return "" +
-                "Titulo = " + titulo +
+        return  "Titulo = " + titulo +
                 " - Autor = " + autor +
                 " - Disponivel? " + disponivel;
     }

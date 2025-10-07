@@ -2,7 +2,7 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main{
 
-    public static void main(String[] args) throws Emprestado {
+    public static void main(String[] args) {
         System.out.println("================================================");
         Livro[] livros = {
                 new Livro("java","Jose"),

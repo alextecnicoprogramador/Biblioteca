@@ -9,7 +9,7 @@ public class Livro {
         this.disponivel = true;
     }
 
-    public void emprestar() throws Emprestado {
+    public void emprestar() {
         if (disponivel) {
             System.out.printf("Emprestando livro %s do autor %s.\n", getTitulo(), getAutor());
             disponivel = false;

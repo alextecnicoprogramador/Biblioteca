@@ -15,7 +15,6 @@ public class Livro {
             disponivel = false;
         } else {
             System.out.println(new Emprestado(titulo));
-            //System.out.println(new Emprestado("O livro " + getTitulo() + " já está emprestado."));
         }
 
     }
